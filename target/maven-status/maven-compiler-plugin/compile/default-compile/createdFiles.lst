@@ -1,0 +1,4 @@
+com/taskprioritizer/web/TaskPrioritizerApplication.class
+com/taskprioritizer/web/model/Task.class
+com/taskprioritizer/web/controller/TaskController.class
+com/taskprioritizer/web/repository/TaskRepository.class
